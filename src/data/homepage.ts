@@ -332,7 +332,7 @@ export const VERIFIED_IMPACT_STATS: VerifiedImpactStat[] = [
     numericValue: ACTIVITIES.length,
     displayValue: String(ACTIVITIES.length),
     label: 'Documented Community Activities',
-    periodAndSource: 'Published archive · FY 2018–2019 to FY 2023–2024',
+    periodAndSource: 'Published archive · FY 2018–2019 to FY 2026–2027',
   },
   {
     id: 'stat-mission-bharari-students',

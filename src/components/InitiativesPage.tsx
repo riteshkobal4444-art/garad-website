@@ -50,7 +50,7 @@ export function InitiativesPage({
   );
 
   usePageSeo({
-    title: 'Garad Foundation — Official Activity Archive (FY 2018–2026)',
+    title: 'Garad Foundation — Official Activity Archive (FY 2018–2027)',
     description:
       'Explore Garad Foundation’s documented financial-year activity archive across Thane and Maharashtra: education drives, women’s health, blood donation, youth development, and community welfare.',
     type: 'website',
@@ -97,11 +97,14 @@ export function InitiativesPage({
 
   const displayYearLabel =
     selectedYear === 'all'
-      ? 'FY 2018–2026'
+      ? 'FY 2018–2027'
+      : selectedYear === 'unspecified'
+      ? 'Date Unspecified'
       : `FY ${formatFinancialYearLabel(selectedYear)}`;
 
   const isUnpopulatedFutureYear =
     selectedYear !== 'all' &&
+    selectedYear !== 'unspecified' &&
     !ACTIVITIES.some((item) => item.year === selectedYear);
 
   return (
@@ -270,7 +273,11 @@ export function InitiativesPage({
             className="chrome-card chrome-card-lift rounded-2xl bg-white p-8 sm:p-12 text-center"
           >
             <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#9A3B1E]">
-              Financial Year {selectedYear === 'all' ? '2018–2026' : formatFinancialYearLabel(selectedYear)}
+              {selectedYear === 'all'
+                ? 'Financial Year 2018–2027'
+                : selectedYear === 'unspecified'
+                ? 'Undated Archive Entries'
+                : `Financial Year ${formatFinancialYearLabel(selectedYear)}`}
             </p>
             <h3 className="mt-2 font-serif text-2xl font-bold text-[#171C19]">
               {searchQuery.trim()
@@ -328,7 +335,7 @@ export function InitiativesPage({
             Showing {filteredActivities.length} of {ACTIVITIES.length} documented
             activities
             {selectedYear === 'all'
-              ? ' across FY 2018–2026 archive'
+              ? ' across FY 2018–2027 archive'
               : ` for ${displayYearLabel}`}
           </span>
         </div>

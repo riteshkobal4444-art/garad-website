@@ -14,12 +14,15 @@ export type ConcreteFinancialYearId =
   | '2022-2023'
   | '2023-2024'
   | '2024-2025'
-  | '2025-2026';
+  | '2025-2026'
+  | '2026-2027';
 
-export type FinancialYearId = 'all' | ConcreteFinancialYearId;
+export type ActivityYearId = ConcreteFinancialYearId | 'unspecified';
+
+export type FinancialYearId = 'all' | ActivityYearId;
 
 /**
- * Standard financial-year filter horizon required across the archive (2019–2020 through 2025–2026).
+ * Standard financial-year filter horizon required across the archive (2019–2020 through 2026–2027).
  * Earlier populated financial years (such as 2018–2019 for Feb/Mar 2019 activities) are
  * automatically included whenever matching records exist.
  */
@@ -31,6 +34,7 @@ export const REQUIRED_FINANCIAL_YEARS: readonly ConcreteFinancialYearId[] = [
   '2023-2024',
   '2024-2025',
   '2025-2026',
+  '2026-2027',
 ] as const;
 
 const KNOWN_FINANCIAL_YEARS = new Set<string>([
@@ -89,12 +93,10 @@ function toConcreteFinancialYear(
  * - "19 February 2019" -> "2018-2019"
  * - "20 March 2019"    -> "2018-2019"
  * - "28 April 2019"    -> "2019-2020"
- * - "1 January 2020"   -> "2019-2020"
- * - "15 October 2021"  -> "2021-2022"
- * - "20 February 2022" -> "2021-2022"
- * - "21 June 2022"     -> "2022-2023"
- * - "27 August 2023"   -> "2023-2024"
- * - "19 February 2024" -> "2023-2024"
+ * - "15 August 2025"   -> "2025-2026"
+ * - "22 March 2026"    -> "2025-2026"
+ * - "20 June 2026"     -> "2026-2027"
+ * - "15 November 2026" -> "2026-2027"
  */
 export function calculateFinancialYear(
   dateInput: Date | string,
@@ -122,7 +124,7 @@ export function calculateFinancialYear(
     return toConcreteFinancialYear(startYear, fallbackYear);
   }
 
-  // 2. Human-readable date with month name + 4-digit year (e.g. "20 March 2019", "April 2019")
+  // 2. Human-readable date with month name + 4-digit year (e.g. "20 March 2019", "September 2026")
   const monthYearMatch = raw.match(
     /\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t|tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b[^0-9]{0,12}\b(20\d{2})\b/i
   );
@@ -162,16 +164,17 @@ export function calculateFinancialYear(
 }
 
 /**
- * Formats a concrete financial-year ID into its full display label using an en-dash.
- * Example: "2019-2020" -> "2019–2020"
+ * Formats an activity year ID into its display label using an en-dash.
+ * Example: "2025-2026" -> "2025–2026", "unspecified" -> "Date Unspecified"
  */
-export function formatFinancialYearLabel(fy: ConcreteFinancialYearId): string {
+export function formatFinancialYearLabel(fy: ActivityYearId): string {
+  if (fy === 'unspecified') return 'Date Unspecified';
   return fy.replace('-', '–');
 }
 
 /**
  * Formats a concrete financial-year ID into a compact pillar axis label.
- * Example: "2019-2020" -> "19–20"
+ * Example: "2026-2027" -> "26–27"
  */
 export function formatFinancialYearShort(fy: ConcreteFinancialYearId): string {
   const [start, end] = fy.split('-');
@@ -188,25 +191,35 @@ export function getFinancialYearStart(fy: ConcreteFinancialYearId): number {
 /**
  * Builds the deduplicated, chronologically ordered financial-year filter list:
  * - Always starts with "All Activities"
- * - Always includes all seven required financial years (2019–2020 through 2025–2026)
- * - Automatically includes any earlier populated financial year (e.g. 2018–2019)
- *   so historical activities are never hidden or misclassified.
+ * - Includes all required financial years (2019–2020 through 2026–2027) and any earlier populated year (e.g. 2018–2019)
+ * - Appends "Date Unspecified" only when undated activities exist, keeping undated entries out of arbitrary financial years
  */
 export function buildFinancialYearFilters(
-  populatedYears: readonly ConcreteFinancialYearId[]
+  populatedYears: readonly ActivityYearId[]
 ): { id: FinancialYearId; label: string }[] {
+  const concretePopulated = populatedYears.filter(
+    (y): y is ConcreteFinancialYearId => y !== 'unspecified'
+  );
+  const hasUnspecified = populatedYears.includes('unspecified');
+
   const uniqueYears = Array.from(
     new Set<ConcreteFinancialYearId>([
-      ...populatedYears,
+      ...concretePopulated,
       ...REQUIRED_FINANCIAL_YEARS,
     ])
   ).sort((a, b) => getFinancialYearStart(a) - getFinancialYearStart(b));
 
-  return [
+  const filters: { id: FinancialYearId; label: string }[] = [
     { id: 'all', label: 'All Activities' },
     ...uniqueYears.map((fy) => ({
       id: fy,
       label: formatFinancialYearLabel(fy),
     })),
   ];
+
+  if (hasUnspecified) {
+    filters.push({ id: 'unspecified', label: 'Date Unspecified' });
+  }
+
+  return filters;
 }

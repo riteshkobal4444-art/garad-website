@@ -131,7 +131,7 @@ export function CivicTrajectory3D({
           <span>Financial Year Timeline</span>
         </div>
         <span className="px-2.5 py-1 rounded-md bg-white/90 border border-[#D8E5DD] text-[11px] font-medium text-[#526058] shadow-[0_1px_2px_rgba(0,0,0,0.03)] tabular-nums">
-          Apr–Mar · FY 2018–2026
+          Apr–Mar · FY 2018–2027
         </span>
       </div>
 
@@ -354,7 +354,7 @@ export function CivicTrajectory3D({
           </span>
         </div>
         <span className="font-mono text-[10.5px] tracking-wider text-[#6A7870] uppercase">
-          FY 2018–2026 HORIZON
+          FY 2018–2027 HORIZON
         </span>
       </div>
     </motion.div>

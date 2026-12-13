@@ -10,6 +10,7 @@ import {
   ActivityImageType,
   applyActivitySampleImages,
 } from './activitySampleImages';
+import { NEW_ACTIVITIES_2025_2026 } from './activitiesBatch2025_2026';
 
 export type { ActivityImageType };
 export type FiscalYearId = FinancialYearId;
@@ -245,7 +246,7 @@ export interface ActivityRecord {
 }
 
 export interface TimelinePillar {
-  id: Exclude<FiscalYearId, 'all'>;
+  id: ConcreteFinancialYearId;
   shortLabel: string;
   verticalLabel: string;
   badgeText: string;
@@ -3203,6 +3204,7 @@ const RAW_ACTIVITIES: ActivityRecord[] = [
       'utsavachi-shidori',
     ],
   },
+  ...NEW_ACTIVITIES_2025_2026,
 ];
 
 export const ACTIVITIES: ActivityRecord[] = RAW_ACTIVITIES.map(
@@ -3224,15 +3226,19 @@ const PILLAR_VARIANT_BY_FY: Record<
   '2023-2024': 'terracotta',
   '2024-2025': 'forest-2',
   '2025-2026': 'forest-4',
+  '2026-2027': 'ochre',
 };
 
-export const TIMELINE_PILLARS: TimelinePillar[] = YEAR_FILTERS.filter(
-  (fy): fy is { id: ConcreteFinancialYearId; label: string } => fy.id !== 'all'
-).map((fy) => {
+const CONCRETE_YEAR_FILTERS = YEAR_FILTERS.filter(
+  (fy): fy is { id: ConcreteFinancialYearId; label: string } =>
+    fy.id !== 'all' && fy.id !== 'unspecified'
+);
+
+export const TIMELINE_PILLARS: TimelinePillar[] = CONCRETE_YEAR_FILTERS.map((fy) => {
   const count = ACTIVITIES.filter((a) => a.year === fy.id).length;
   const maxCount = Math.max(
     1,
-    ...YEAR_FILTERS.filter((y) => y.id !== 'all').map(
+    ...CONCRETE_YEAR_FILTERS.map(
       (y) => ACTIVITIES.filter((a) => a.year === y.id).length
     )
   );

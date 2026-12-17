@@ -3516,21 +3516,21 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
   },
 
   // ---------------------------------------------------------------------------
-  // 20. Project Urja – Portable Solar Light Initiative (Date & Location Unspecified)
+  // 20. Project Urja – Portable Solar Light Initiative (10 October 2025 — Mhasroli, Maharashtra)
   // ---------------------------------------------------------------------------
   {
     id: 'activity-35',
     slug: 'project-urja-portable-solar-light-initiative',
-    archiveNumber: 'GF-UN-35',
+    archiveNumber: 'GF-25-35',
     title: 'Project Urja – Bringing Safe, Sustainable Solar Lighting to Tribal Communities',
     subtitle: 'Project Urja – Portable Solar Light Initiative',
     shortTitle: 'Project Urja – Portable Solar Light',
-    year: 'unspecified',
-    yearDisplay: 'Date Unspecified',
-    date: 'Date Not Specified',
-    cardDate: 'Date Unspecified',
-    location: 'Location Not Specified',
-    cardLocation: '',
+    year: calculateFinancialYear('10 October 2025'),
+    yearDisplay: formatFinancialYearLabel(calculateFinancialYear('10 October 2025')),
+    date: '10 October 2025',
+    cardDate: '10 October 2025',
+    location: 'Mhasroli, Maharashtra',
+    cardLocation: 'Mhasroli, Maharashtra',
     category: 'Community Welfare',
     secondaryCategories: ['Education', 'Environment'],
     categoryDisplayLabel: 'Project / Community Development / Renewable Energy',
@@ -3540,40 +3540,42 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
     cardStatIcon: 'leaf',
     introduction:
       'In many tribal and rural communities, reliable electricity and safe evening lighting remain everyday challenges that affect both household wellbeing and children’s ability to study after sunset. Through Project Urja – Portable Solar Light Initiative, Garad Foundation introduced practical, portable solar lighting solutions and solar energy awareness in tribal communities, reaching 1,040 students across 20 schools.',
-    seoTitle: 'Project Urja – Portable Solar Light Initiative — Garad Foundation',
+    seoTitle: 'Project Urja – Portable Solar Light Initiative (2025) — Garad Foundation',
     seoDescription:
-      'Archival project report on Garad Foundation’s Project Urja – Portable Solar Light Initiative, bringing safe, sustainable solar lighting and energy awareness to 1,040 students across 20 schools.',
+      'Archival project report on Garad Foundation’s Project Urja – Portable Solar Light Initiative on 10 October 2025 in Mhasroli, Maharashtra, bringing safe, sustainable solar lighting and energy awareness to 1,040 students across 20 schools.',
     heroImage: {
       imagePath: null,
-      alt: 'Archival placeholder for Project Urja – Portable Solar Light Initiative',
+      alt: 'Archival placeholder for Project Urja – Portable Solar Light Initiative in Mhasroli, Maharashtra',
       caption:
-        'Project Urja – Bringing Safe, Sustainable Solar Lighting to Tribal Communities (1,040 students reached across 20 schools).',
-      dateRecorded: 'Date not specified in source report',
-      locationRecorded: 'Location not specified in source report',
+        'Project Urja – Bringing Safe, Sustainable Solar Lighting to Tribal Communities (10 October 2025, Mhasroli, Maharashtra) — 1,040 students reached across 20 schools.',
+      dateRecorded: '10 October 2025',
+      locationRecorded: 'Mhasroli, Maharashtra',
       visualMotif: 'environment',
       placeholderLabel: 'Archival Photograph Pending · Project Urja',
       safeguardingNote:
-        'Official event photographs, dates, and location specifics are not recorded in the source project report.',
+        'Official event photographs for Project Urja (10 October 2025, Mhasroli, Maharashtra) are awaiting archival upload.',
     },
     cardImage: {
       imagePath: null,
       alt: 'Archival card placeholder for Project Urja portable solar light initiative',
       caption: 'Portable solar lighting and clean energy awareness reaching 1,040 students across 20 schools.',
+      dateRecorded: '10 October 2025',
+      locationRecorded: 'Mhasroli, Maharashtra',
       visualMotif: 'environment',
-      placeholderLabel: 'Project Urja · 1,040 Students · 20 Schools',
+      placeholderLabel: 'Mhasroli · 1,040 Students · 20 Schools',
     },
     metadataCards: [
       {
         id: 'meta-date',
         eyebrow: 'Date',
-        title: 'Date Not Specified',
-        subtitle: 'Not recorded in source report',
+        title: '10 October 2025',
+        subtitle: 'FY 2025–2026',
         icon: 'calendar',
       },
       {
         id: 'meta-location',
         eyebrow: 'Location',
-        title: 'Not Specified',
+        title: 'Mhasroli, Maharashtra',
         subtitle: 'Tribal and rural communities covered',
         icon: 'map-pin',
       },
@@ -3665,17 +3667,17 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
       heading: 'Education Support, Healthier Homes and Community Empowerment',
       paragraphs: [
         'For many students across the 20 participating schools, a reliable solar light provides brighter, safer evening study conditions, supporting continuity in learning without straining eyes in dim or smoky rooms.',
-        'Reducing dependence on harmful traditional lighting fuels also contributes to healthier living conditions inside rural homes, while showing how community-driven problem solving can nurture confidence, clean-energy habits, and lasting self-reliance. Archival note: exact implementation dates, specific village or district names, partner details, and total unit counts were not recorded in the source report and remain unspecified.',
+        'Reducing dependence on harmful traditional lighting fuels also contributes to healthier living conditions inside rural homes, while showing how community-driven problem solving can nurture confidence, clean-energy habits, and lasting self-reliance.',
       ],
     },
     outputs: {
       sidebarTitle: 'Documented Outputs',
       items: [
+        'Conducted on 10 October 2025 in Mhasroli, Maharashtra',
         '1,040 students reached across 20 schools',
         'Customised existing solar solutions into compact, lightweight, durable portable lights for tribal communities',
         'Conducted awareness sessions on solar energy benefits, proper charging, and care',
         'Engaged youth volunteers directly in modifying and implementing local clean-energy solutions',
-        'Archival note: exact dates, locations, partner names, and total device counts are not specified in the source record',
       ],
     },
     reflection: {
@@ -3688,13 +3690,15 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
     gallery: [
       {
         imagePath: null,
-        alt: 'Archival slot for Project Urja portable solar light initiative',
+        alt: 'Archival slot for Project Urja portable solar light initiative in Mhasroli, Maharashtra',
         caption:
-          'Project Urja – Portable Solar Light Initiative — Bringing safe, sustainable solar lighting and energy awareness to 1,040 students across 20 schools.',
+          'Project Urja – Portable Solar Light Initiative (10 October 2025, Mhasroli, Maharashtra) — Bringing safe, sustainable solar lighting and energy awareness to 1,040 students across 20 schools.',
+        dateRecorded: '10 October 2025',
+        locationRecorded: 'Mhasroli, Maharashtra',
         visualMotif: 'environment',
         placeholderLabel: 'Archival Slot · Project Urja',
         safeguardingNote:
-          'Placeholder awaiting official event photographs; dates and locations are unspecified in the source record.',
+          'Placeholder awaiting official event photographs from 10 October 2025 in Mhasroli, Maharashtra.',
       },
     ],
     relatedActivitySlugs: [

@@ -1949,26 +1949,26 @@ function getActivityBeneficiaryDetails(activity: ActivityRecord): {
 
     case 'project-urja-portable-solar-light-initiative':
       return {
-        targetGroup: 'Students and households across tribal and rural communities with limited reliable electricity.',
-        actualReach: '1,040 students reached across 20 schools (dates, locations, partner details, and total device counts not specified in source report).',
+        targetGroup: 'Students and households across tribal and rural communities in Mhasroli, Maharashtra with limited reliable electricity.',
+        actualReach: '1,040 students reached across 20 schools on 10 October 2025 in Mhasroli, Maharashtra.',
         keyAchievement:
-          'Combined youth-led adaptation of compact, portable solar lighting systems with energy-awareness and care training across 20 schools serving 1,040 students.',
+          'Combined youth-led adaptation of compact, portable solar lighting systems with energy-awareness and care training across 20 schools serving 1,040 students in Mhasroli, Maharashtra.',
         tableHeaders: ['Project Parameter', 'Documented Detail', 'Verification / Archive Notes'],
         tableRows: [
+          ['Date & Location', '10 October 2025 | Mhasroli, Maharashtra', 'Financial Year 2025-2026 documented record'],
           ['Verified Reach', '1,040 students | 20 schools', 'Directly documented reach figures in source report'],
           ['Technology Approach', 'Customised portable solar lights', 'Compact, lightweight, durable modification of existing solar systems'],
           ['Education & Youth Role', 'Energy awareness & youth innovation', 'Sessions on solar benefits, charging, and maintenance; youth-led implementation'],
-          ['Dates, Locations & Unit Count', 'Not specified in source record', 'No dates, district names, partner names, or unit totals are fabricated'],
         ],
         outcomesNote:
-          'Documented records confirm outreach reaching 1,040 students across 20 schools alongside practical solar-lighting adaptation and community energy-awareness sessions. Exact implementation dates, geographic locations, partner credits, and device unit totals are not recorded in the source report and remain unspecified.',
+          'Documented records confirm outreach on 10 October 2025 in Mhasroli, Maharashtra reaching 1,040 students across 20 schools alongside practical solar-lighting adaptation and community energy-awareness sessions.',
         challenges: [
           'Modifying existing solar lighting solutions to be compact, durable, and dependable under rural operating conditions.',
           'Pairing physical lighting access with practical community education on proper charging and system maintenance.',
         ],
         acknowledgements: [
           'Young volunteers who designed, modified, and implemented practical portable solar solutions.',
-          'Educators, students, and community members across the 20 participating schools.',
+          'Educators, students, and community members across the 20 participating schools in Mhasroli, Maharashtra.',
         ],
       };
 

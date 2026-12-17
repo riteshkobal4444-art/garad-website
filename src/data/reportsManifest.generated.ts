@@ -259,7 +259,7 @@ export const GENERATED_ACTIVITY_REPORTS: Record<string, GeneratedReportFileMeta>
   "project-urja-portable-solar-light-initiative": {
     "fileUrl": "/assets/reports/activities/project-urja-portable-solar-light-initiative-report.pdf",
     "downloadFilename": "Garad-Foundation-Project-Urja-Portable-Solar-Light-Initiative-Report.pdf",
-    "fileSizeBytes": 15679,
+    "fileSizeBytes": 15610,
     "fileSizeLabel": "15 KB",
     "pageCount": 5
   }

@@ -12,7 +12,8 @@ export type AppRoute =
   | { view: 'csr-project'; slug: string }
   | { view: 'volunteer' }
   | { view: 'donate' }
-  | { view: 'donation-success'; reference: string; token: string };
+  | { view: 'donation-success'; reference: string; token: string }
+  | { view: 'admin'; subPath: string };
 
 /**
  * Parses clean History API pathname routes:
@@ -105,6 +106,15 @@ export function parseCurrentRoute(): AppRoute {
     return { view: 'activity', slug: activityMatch[1].toLowerCase() };
   }
 
+  if (pathname === '/admin') {
+    return { view: 'admin', subPath: '' };
+  }
+
+  const adminMatch = pathname.match(/^\/admin\/(.+)$/i);
+  if (adminMatch && adminMatch[1]) {
+    return { view: 'admin', subPath: adminMatch[1].toLowerCase() };
+  }
+
   return { view: 'home' };
 }
 
@@ -163,6 +173,11 @@ export function getDonatePath(): string {
 export function getDonationSuccessPath(reference: string, token: string): string {
   const params = new URLSearchParams({ ref: reference, token });
   return `/donation-success?${params.toString()}`;
+}
+
+export function getAdminPath(subPath?: string): string {
+  const clean = (subPath || '').replace(/^\/+|\/+$/g, '');
+  return clean ? `/admin/${clean}` : '/admin';
 }
 
 export function pushRoute(path: string): void {

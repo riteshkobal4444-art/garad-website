@@ -5,6 +5,7 @@ import {
   FileText,
   Handshake,
   HeartHandshake,
+  LayoutDashboard,
   Menu,
   Users,
   X,
@@ -38,6 +39,7 @@ interface NavbarProps {
   onNavigateDonate: () => void;
   onNavigateCsr: () => void;
   onNavigateReports: () => void;
+  onNavigateAdmin?: () => void;
 }
 
 const PRIMARY_NAV_ITEMS: {
@@ -72,6 +74,7 @@ export function Navbar({
   onNavigateDonate,
   onNavigateCsr,
   onNavigateReports,
+  onNavigateAdmin,
 }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -335,6 +338,25 @@ export function Navbar({
                       </p>
                     </div>
                   </a>
+
+                  {onNavigateAdmin && (
+                    <a
+                      href="/admin"
+                      role="menuitem"
+                      onClick={(e) => handleLinkClick(e, onNavigateAdmin)}
+                      className="mt-0.5 w-full flex items-start gap-3 px-3 py-2.5 rounded-xl hover:bg-white transition-colors"
+                    >
+                      <LayoutDashboard className="w-4 h-4 text-[#0D3021] shrink-0 mt-0.5" />
+                      <div>
+                        <p className="text-[13px] font-semibold text-[#142019] leading-tight">
+                          Admin Studio
+                        </p>
+                        <p className="mt-0.5 text-[11.5px] text-[#606A64] leading-snug">
+                          Internal Operations Portal (Demo)
+                        </p>
+                      </div>
+                    </a>
+                  )}
                 </motion.div>
               )}
             </AnimatePresence>
@@ -428,6 +450,16 @@ export function Navbar({
                 <FileText className="w-4 h-4 text-[#9A3B1E]" />
                 <span>Reports &amp; Publications</span>
               </a>
+              {onNavigateAdmin && (
+                <a
+                  href="/admin"
+                  onClick={(e) => handleLinkClick(e, onNavigateAdmin)}
+                  className="min-h-[44px] flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-[14.5px] font-medium text-[#0D3021] hover:bg-white"
+                >
+                  <LayoutDashboard className="w-4 h-4 text-[#0D3021]" />
+                  <span>Admin Studio</span>
+                </a>
+              )}
             </div>
           </motion.div>
         )}

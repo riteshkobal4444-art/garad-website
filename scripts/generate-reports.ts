@@ -122,6 +122,100 @@ const ACTIVITY_FILENAME_MAP: Record<
     fileSlug: 'project-savitri-report.pdf',
     downloadFilename: 'Garad-Foundation-Project-Savitri-Activity-Report.pdf',
   },
+  'school-bag-distribution-gorhegaon-palghar': {
+    fileSlug: 'school-bag-distribution-gorhegaon-palghar-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-School-Bag-Distribution-Gorhegaon-Activity-Report.pdf',
+  },
+  'raincoat-distribution-kev-vikramgad': {
+    fileSlug: 'raincoat-distribution-kev-vikramgad-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Raincoat-Distribution-Kev-Vikramgad-Activity-Report.pdf',
+  },
+  'eco-friendly-ganpati-making-workshop-2025': {
+    fileSlug: 'eco-friendly-ganpati-making-workshop-2025-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Eco-Friendly-Ganpati-Workshop-2025-Activity-Report.pdf',
+  },
+  'communication-skills-public-speaking-workshop': {
+    fileSlug: 'communication-skills-public-speaking-workshop-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Communication-Skills-Public-Speaking-Workshop-Activity-Report.pdf',
+  },
+  'flood-relief-hygiene-kit-distribution-dharashiv': {
+    fileSlug: 'flood-relief-hygiene-kit-distribution-dharashiv-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Dharashiv-Flood-Relief-Hygiene-Kits-Activity-Report.pdf',
+  },
+  'youth-leadership-development-workshop-2025': {
+    fileSlug: 'youth-leadership-development-workshop-2025-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Youth-Leadership-Workshop-2025-Activity-Report.pdf',
+  },
+  'dhaanyavitaran-phase-3': {
+    fileSlug: 'dhaanyavitaran-phase-3-report.pdf',
+    downloadFilename: 'Garad-Foundation-Dhaanyavitaran-Phase-3-Activity-Report.pdf',
+  },
+  'abhivyakta-2026': {
+    fileSlug: 'abhivyakta-2026-report.pdf',
+    downloadFilename: 'Garad-Foundation-Abhivyakta-2026-Activity-Report.pdf',
+  },
+  'shivshala-bahadoli': {
+    fileSlug: 'shivshala-bahadoli-report.pdf',
+    downloadFilename: 'Garad-Foundation-Shivshala-Bahadoli-Activity-Report.pdf',
+  },
+  'dhaanyavitaran-phase-4': {
+    fileSlug: 'dhaanyavitaran-phase-4-report.pdf',
+    downloadFilename: 'Garad-Foundation-Dhaanyavitaran-Phase-4-Activity-Report.pdf',
+  },
+  'mission-bharari-phase-4-kit-assembly': {
+    fileSlug: 'mission-bharari-phase-4-kit-assembly-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Mission-Bharari-Phase-4-Kit-Assembly-Activity-Report.pdf',
+  },
+  'mission-bharari-phase-4-shahapur-distribution': {
+    fileSlug: 'mission-bharari-phase-4-shahapur-distribution-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Mission-Bharari-Phase-4-Shahapur-Distribution-Activity-Report.pdf',
+  },
+  'eco-friendly-ganpati-making-schools-2026': {
+    fileSlug: 'eco-friendly-ganpati-making-schools-2026-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Eco-Friendly-Ganpati-Schools-2026-Activity-Report.pdf',
+  },
+  'mission-bharari-phase-4-prayagraj': {
+    fileSlug: 'mission-bharari-phase-4-prayagraj-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Mission-Bharari-Phase-4-Prayagraj-Activity-Report.pdf',
+  },
+  'kolam-art-workshop-2026': {
+    fileSlug: 'kolam-art-workshop-2026-report.pdf',
+    downloadFilename: 'Garad-Foundation-Kolam-Art-Workshop-2026-Activity-Report.pdf',
+  },
+  'youth-leadership-training-program-2026': {
+    fileSlug: 'youth-leadership-training-program-2026-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Youth-Leadership-Training-Program-2026-Activity-Report.pdf',
+  },
+  'communication-skills-training-field-facilitators-pali': {
+    fileSlug: 'communication-skills-training-field-facilitators-pali-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Field-Facilitator-Communication-Training-Pali-Activity-Report.pdf',
+  },
+  'time-management-self-discipline-session': {
+    fileSlug: 'time-management-self-discipline-session-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Time-Management-Self-Discipline-Activity-Report.pdf',
+  },
+  'shivshala-panvel': {
+    fileSlug: 'shivshala-panvel-report.pdf',
+    downloadFilename: 'Garad-Foundation-Shivshala-Panvel-Activity-Report.pdf',
+  },
+  'project-urja-portable-solar-light-initiative': {
+    fileSlug: 'project-urja-portable-solar-light-initiative-report.pdf',
+    downloadFilename:
+      'Garad-Foundation-Project-Urja-Portable-Solar-Light-Initiative-Report.pdf',
+  },
 };
 
 function formatFileSize(bytes: number): string {
@@ -137,12 +231,15 @@ function formatFileSize(bytes: number): string {
 function sanitizePdfText(text: string): string {
   return text
     .replace(/\u2014/g, ' - ')
-    .replace(/\u2013/g, '-')
+    .replace(/\u2013|\u2012/g, '-')
     .replace(/\u2018|\u2019/g, "'")
     .replace(/\u201C|\u201D/g, '"')
     .replace(/\u2026/g, '...')
     .replace(/\u20B9/g, 'INR ')
-    .replace(/\u00B7/g, ' | ');
+    .replace(/\u00B7/g, ' | ')
+    .replace(/\u00A0/g, ' ')
+    .replace(/\u0101/g, 'a')
+    .replace(/\u0100/g, 'A');
 }
 
 function drawGaradEmblem(
@@ -1364,7 +1461,6 @@ function getActivityBeneficiaryDetails(activity: ActivityRecord): {
       };
 
     case 'marathi-rajbhasha-divas-spardha':
-    default:
       return {
         targetGroup:
           'Youth speakers participating in online Marathi elocution (Vakta Spardha).',
@@ -1392,6 +1488,516 @@ function getActivityBeneficiaryDetails(activity: ActivityRecord): {
         acknowledgements: [
           'All participating Marathi speakers and the eight documented awardees.',
           'Garad Foundation organising and evaluation volunteers.',
+        ],
+      };
+
+    case 'school-bag-distribution-gorhegaon-palghar':
+      return {
+        targetGroup: 'School-going children in Gorhegaon, Palghar, Maharashtra.',
+        actualReach: '200 students received school bags on 15 August 2025.',
+        keyAchievement:
+          'Addressed an everyday need observed during library engagement in Gorhegaon by delivering 200 donor-supported school bags on Independence Day.',
+        tableHeaders: ['Distribution Parameter', 'Documented Detail', 'Context / Notes'],
+        tableRows: [
+          ['Students Supported', '200 students', 'Received sturdy school bags in Gorhegaon, Palghar'],
+          ['Distribution Date', '15 August 2025', 'Delivered during Independence Day community programme'],
+          ['Support Model', 'Donor-supported drive', 'Need identified during ongoing village library work'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm 200 students in Gorhegaon received school bags on 15 August 2025. Longitudinal attendance tracking is not specified in the source record.',
+        challenges: [
+          'Procuring durable, student-suitable school bags in sufficient quantity for 200 children in Gorhegaon.',
+          'Coordinating orderly Independence Day distribution with community families and donors.',
+        ],
+        acknowledgements: [
+          'Supporting donors who funded the 200 school bags for Gorhegaon students.',
+          'Community members and Garad Foundation volunteers in Gorhegaon, Palghar.',
+        ],
+      };
+
+    case 'raincoat-distribution-kev-vikramgad':
+      return {
+        targetGroup: 'Rural school students at Zilla Parishad Central School, Kev, Vikramgad, Palghar.',
+        actualReach: '200 students equipped with height-matched raincoats on 17 August 2025.',
+        keyAchievement:
+          'Protected 200 children commuting during peak monsoon rain by sizing every raincoat according to individual student height.',
+        tableHeaders: ['Distribution Parameter', 'Documented Detail', 'Context / Notes'],
+        tableRows: [
+          ['Students Reached', '200 students', 'Height-matched raincoats provided for monsoon commute'],
+          ['School Covered', 'Zilla Parishad Central School, Kev', 'Located in Vikramgad, Palghar, Maharashtra'],
+          ['Sizing Method', 'Matched by student height', 'Ensured practical usability across age groups'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm 200 students at Zilla Parishad Central School, Kev received fitted raincoats on 17 August 2025. Post-monsoon attendance percentages are not specified in the source report.',
+        challenges: [
+          'Arranging and sorting raincoats across multiple student heights so younger and older children received practical fits.',
+          'Delivering monsoon protection promptly during active August rainfall in Vikramgad.',
+        ],
+        acknowledgements: [
+          'Teachers and school leadership at Zilla Parishad Central School, Kev, Vikramgad.',
+          'Supporters and Garad Foundation volunteers who coordinated height-matched distribution.',
+        ],
+      };
+
+    case 'eco-friendly-ganpati-making-workshop-2025':
+      return {
+        targetGroup: 'Community members and families interested in eco-friendly Ganeshotsav celebration.',
+        actualReach: 'Free 3-hour hands-on community workshop (11:00 AM - 2:00 PM) at Babu Genu Bhavan, Thane West (participant count not numerically specified).',
+        keyAchievement:
+          'Enabled community members to sculpt their own natural Shadu clay Ganpati idols at zero participation fee.',
+        tableHeaders: ['Workshop Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Date & Duration', '24 August 2025 (11:00 AM - 2:00 PM)', 'Three-hour guided hands-on sculpting session'],
+          ['Venue', 'Babu Genu Bhavan, Jambli Naka', 'Thane West, Maharashtra'],
+          ['Medium & Fee', 'Natural Shadu clay (Free)', 'Promoted eco-friendly, biodegradable idol immersion'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm completion of the free Shadu clay workshop and positive participant feedback (including Vedatrayee Thakare and Disha Ghatge). Total attendee headcount is not specified in the source record.',
+        challenges: [
+          'Guiding first-time participants through clay conditioning and sculpting within a three-hour open workshop window.',
+          'Encouraging practical shifts away from plaster-of-Paris idols toward biodegradable Shadu clay.',
+        ],
+        acknowledgements: [
+          'Workshop participants including Vedatrayee Thakare and Disha Ghatge for sharing reflections.',
+          'Garad Foundation facilitators and venue supporters at Babu Genu Bhavan, Thane West.',
+        ],
+      };
+
+    case 'communication-skills-public-speaking-workshop':
+      return {
+        targetGroup: 'Students seeking confidence in communication and public speaking.',
+        actualReach: 'Approximately 30 students engaged through expert guidance, group discussions, and speaking activities.',
+        keyAchievement:
+          'Provided a structured, participatory practice forum where approximately 30 students strengthened clarity and stage confidence.',
+        tableHeaders: ['Programme Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Participants', 'Approx. 30 students', 'Cohort size recorded as approximate in source report'],
+          ['Learning Modes', 'Guidance, discussion, activities', 'Combined expert feedback with practical speaking exercises'],
+          ['Date & Venue', 'Not specified', 'Exact date and venue were not recorded in the source report'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm interactive participation by approximately 30 students across discussion and speaking exercises. Longitudinal speaking assessments, date, and location are not specified in the source report.',
+        challenges: [
+          'Helping hesitant student speakers participate comfortably in front of peers within an interactive group session.',
+          'Balancing expert instruction with individual speaking practice time for roughly 30 participants.',
+        ],
+        acknowledgements: [
+          'Guest resource persons and facilitators guiding the session.',
+          'Participating students and Garad Foundation coordinating volunteers.',
+        ],
+      };
+
+    case 'flood-relief-hygiene-kit-distribution-dharashiv':
+      return {
+        targetGroup: 'Flood-affected households in Paranda and Bhoom talukas of Dharashiv district following September 2025 flooding.',
+        actualReach: 'Stated programme target of 500 affected families at INR 600 per family kit (verified final distribution count not separately specified).',
+        keyAchievement:
+          'Mobilised a transparent, nine-item post-flood hygiene relief response tailored to Paranda and Bhoom, Dharashiv on 18 October 2025.',
+        tableHeaders: ['Relief Parameter', 'Documented Specification', 'Verification / Archive Status'],
+        tableRows: [
+          ['Response Region', 'Paranda & Bhoom, Dharashiv', 'Following severe September 2025 rainfall and flooding'],
+          ['Stated Target Reach', '500 families (Target)', 'Stated target figure only - not a confirmed distribution count'],
+          ['Kit Cost & Scope', 'INR 600 per family (9 items)', 'Phenyl, toothbrush, sanitary pads, toothpaste, bathing soap, sanitiser, dishwashing soap, mosquito repellent, floor-cleaning cloth'],
+        ],
+        outcomesNote:
+          'This record documents the 18 October 2025 flood-relief initiative parameters: Paranda and Bhoom coverage, INR 600 per-kit composition of 9 essential hygiene items, and a stated target of 500 families. Final verified beneficiary distribution totals are not separately confirmed in the source record.',
+        challenges: [
+          'Addressing urgent post-flood household disinfection, personal hygiene, and menstrual-care needs simultaneously.',
+          'Maintaining strict transparency between planned relief targets (500 families) and verified post-drive tallies.',
+        ],
+        acknowledgements: [
+          'Contributors supporting the INR 600 per-family hygiene relief kit model.',
+          'Volunteers and community coordinators responding to flood-affected communities in Dharashiv.',
+        ],
+      };
+
+    case 'youth-leadership-development-workshop-2025':
+      return {
+        targetGroup: 'Young adults participating in structured personal and team leadership training.',
+        actualReach: 'Approximately 30 participants completed the 7.5-hour workshop (9:00 AM - 4:30 PM) on 9 November 2025.',
+        keyAchievement:
+          'Delivered a comprehensive full-day four-module curriculum spanning self-leadership, team leadership, time management, and financial planning.',
+        tableHeaders: ['Module / Parameter', 'Documented Detail', 'Scope Covered'],
+        tableRows: [
+          ['Cohort & Schedule', 'Approx. 30 participants', '9 November 2025, 9:00 AM - 4:30 PM (7.5 hours)'],
+          ['Venue', 'Pratap Office, Wamanrao Oka Blood Centre', 'Ghantali Road, Thane West, Maharashtra'],
+          ['Core Curriculum', '4 leadership pillars', 'Self-leadership, team leadership, time management, financial planning'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm delivery of the full-day four-pillar workshop for approximately 30 participants. Long-term follow-up indicators are not specified in the source report.',
+        challenges: [
+          'Structuring four distinct personal and team competency modules within a single 7.5-hour interactive day.',
+          'Keeping sessions reflective and actionable for approximately 30 young participants.',
+        ],
+        acknowledgements: [
+          'Wamanrao Oka Blood Centre (Pratap Office) for hosting the workshop in Thane West.',
+          'Session facilitators, youth participants, and Garad Foundation volunteers.',
+        ],
+      };
+
+    case 'dhaanyavitaran-phase-3':
+      return {
+        targetGroup: 'Rural households, widowed women, and school students in Gorhegaon, Palghar.',
+        actualReach: '220 families (food-grain kits), 130 widowed women (food-grain kits and sarees), and 180 students (school bags and educational materials).',
+        keyAchievement:
+          'Executed a three-tier rural welfare distribution in partnership with Sadguru Krupa Hi Kevalam in Gorhegaon on 30 November 2025.',
+        tableHeaders: ['Beneficiary Group', 'Documented Reach', 'Assistance Provided'],
+        tableRows: [
+          ['Rural Families', '220 families', 'Essential food-grain kits'],
+          ['Widowed Women', '130 widowed women', 'Food-grain kit and a saree'],
+          ['School Students', '180 students', 'School bags and educational materials'],
+        ],
+        outcomesNote:
+          'Documented outputs verify multi-generational assistance delivered on 30 November 2025 in Gorhegaon across 220 families, 130 widowed women, and 180 students. Longitudinal household impact metrics were not formally tracked.',
+        challenges: [
+          'Coordinating three simultaneous distribution streams (families, widowed women, and students) smoothly at village scale.',
+          'Aligning food-grain, clothing, and student kit logistics between partner organisations.',
+        ],
+        acknowledgements: [
+          'Sadguru Krupa Hi Kevalam for jointly organising Dhaanyavitaran - Phase 3.',
+          'Donors, community elders in Gorhegaon, and Garad Foundation volunteers.',
+        ],
+      };
+
+    case 'abhivyakta-2026':
+      return {
+        targetGroup: 'School students across Maharashtra participating in public speaking, drawing, and group folk-music competitions.',
+        actualReach: 'More than 20 participating schools and nearly 200 students from Thane, Mumbai, Mangaon, Parbhani, and other districts.',
+        keyAchievement:
+          'Expanded Abhivyakta into a state-level cultural platform in Thane on 15 February 2026 across three creative tracks.',
+        tableHeaders: ['Event Dimension', 'Documented Reach', 'Notes'],
+        tableRows: [
+          ['Schools & Students', '>20 schools | Nearly 200 students', 'Approximate statewide turnout on 15 February 2026'],
+          ['Geographic Spread', 'Thane, Mumbai, Mangaon, Parbhani & more', 'Hosted in Thane, Maharashtra'],
+          ['Competition Tracks', '3 creative disciplines', 'Public speaking, drawing, and group folk-music performances + prizes'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm participation by more than 20 schools and nearly 200 students across public speaking, drawing, and group folk-music competitions, concluding with a formal prize distribution ceremony.',
+        challenges: [
+          'Managing multi-district travel coordination and scheduling for nearly 200 students across three stage and studio tracks.',
+          'Curating fair evaluation panels spanning oratory, visual drawing, and traditional regional group folk music.',
+        ],
+        acknowledgements: [
+          'Participating schools, teachers, and students from Thane, Mumbai, Mangaon, Parbhani, and partner regions.',
+          'Jury members, cultural mentors, and Garad Foundation organising volunteers.',
+        ],
+      };
+
+    case 'shivshala-bahadoli':
+      return {
+        targetGroup: 'Standards 8 and 9 students at Nutan Vidyalaya, Bahadoli, Maharashtra.',
+        actualReach: 'Standards 8 and 9 classes engaged on 19 February 2026 (exact student headcount not specified in source report).',
+        keyAchievement:
+          'Commemorated Chhatrapati Shivaji Maharaj Jayanti and Garad Foundation\'s 8th anniversary with an experiential history and ethics session.',
+        tableHeaders: ['Session Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Classes Covered', 'Standards 8 & 9', 'Nutan Vidyalaya, Bahadoli, Maharashtra'],
+          ['Date & Occasion', '19 February 2026', 'Chhatrapati Shivaji Maharaj Jayanti & 8th Anniversary'],
+          ['Pedagogy & Themes', 'Games, puzzles & interactive play', 'Explored leadership, integrity, resourcefulness, and ethics'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm successful delivery of interactive Shivshala learning modules to Standards 8 and 9 on 19 February 2026. Exact class strength was not recorded in the source summary.',
+        challenges: [
+          'Designing historical activities and word puzzles that inspire ethical reflection rather than textbook memorisation.',
+          'Adapting experiential facilitation smoothly across both Standard 8 and Standard 9 student groups.',
+        ],
+        acknowledgements: [
+          'Principal, faculty, and students of Nutan Vidyalaya, Bahadoli.',
+          'Garad Foundation facilitators marking the Foundation\'s 8th anniversary in classrooms.',
+        ],
+      };
+
+    case 'dhaanyavitaran-phase-4':
+      return {
+        targetGroup: 'Rural women, households, and school students across four hamlets in the Kharvali area.',
+        actualReach: '200 women (food-grain kits and household items) and more than 200 students (school bags and snack kits) across 4 villages.',
+        keyAchievement:
+          'Delivered dual household and student assistance across Takli Pada, Aapti Pada, Kharivali Pada, and Khutalwada on 22 March 2026.',
+        tableHeaders: ['Beneficiary Stream', 'Documented Reach', 'Coverage & Support Provided'],
+        tableRows: [
+          ['Rural Women', '200 women', 'Food-grain kits and household items across 4 villages'],
+          ['School Students', '>200 students', 'School bags and snack kits'],
+          ['Hamlets Covered', '4 Kharvali area villages', 'Takli Pada, Aapti Pada, Kharivali Pada, Khutalwada'],
+        ],
+        outcomesNote:
+          'Documented outputs verify combined outreach to 200 women and more than 200 students across four Kharvali-area hamlets on 22 March 2026 in partnership with Dr. Jatin Kothari and Sadguru Krupa Hi Kevalam.',
+        challenges: [
+          'Transporting bulk grain kits, household provisions, school bags, and snack kits across four rural padas in one day.',
+          'Ensuring accurate beneficiary coordination across three collaborating partner teams.',
+        ],
+        acknowledgements: [
+          'Dr. Jatin Kothari and Sadguru Krupa Hi Kevalam as co-organisers.',
+          'Local residents across Takli Pada, Aapti Pada, Kharivali Pada, and Khutalwada, plus volunteers.',
+        ],
+      };
+
+    case 'mission-bharari-phase-4-kit-assembly':
+      return {
+        targetGroup: 'Volunteer logistics preparation serving 300 beneficiary students under Mission Bharari - Phase 4.',
+        actualReach: '300 complete student educational kits assembled on 20 June 2026 in Shahapur (kit preparation only; distribution documented separately).',
+        keyAchievement:
+          'Sorted, checked, and assembled 300 standardised student stationery kits ahead of Shahapur Taluka school distribution.',
+        tableHeaders: ['Assembly Parameter', 'Documented Detail', 'Scope Note'],
+        tableRows: [
+          ['Quantity Assembled', '300 student educational kits', 'Notebooks, pencils, colours, rulers, pouches & learning items'],
+          ['Date & Location', '20 June 2026 | Shahapur', 'Pre-distribution volunteer packing session'],
+          ['Scope Boundary', 'Kit assembly only', 'School-level distribution documented in separate archive entry'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm 300 standardised student learning kits assembled on 20 June 2026 in Shahapur. Actual handover to students is recorded under Mission Bharari - Phase 4: Shahapur Distribution.',
+        challenges: [
+          'Verifying uniform item counts across every single pouch and notebook bundle across all 300 kits.',
+          'Keeping assembly stages strictly separated from field distribution records for archival clarity.',
+        ],
+        acknowledgements: [
+          'Volunteers who sorted, verified, and packed all 300 educational kits in Shahapur.',
+          'Donors and supporters enabling Mission Bharari - Phase 4.',
+        ],
+      };
+
+    case 'mission-bharari-phase-4-shahapur-distribution':
+      return {
+        targetGroup: 'Rural school students across six villages in Shahapur Taluka, Maharashtra.',
+        actualReach: '300 students reached across 6 schools on 21 June 2026.',
+        keyAchievement:
+          'Delivered assembled educational kits directly to 300 students across 6 villages (Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad) on 21 June 2026.',
+        tableHeaders: ['Distribution Parameter', 'Documented Detail', 'Villages / Notes'],
+        tableRows: [
+          ['Students & Schools', '300 students across 6 schools', 'Direct school-based distribution in Shahapur Taluka'],
+          ['Distribution Date', '21 June 2026', 'Financial Year 2026-2027 (separate from 20 June kit assembly)'],
+          ['6 Villages Covered', 'Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, Jambhulwad', 'Also documented separately from Prayagraj Phase 4 outreach'],
+        ],
+        outcomesNote:
+          'Documented outputs verify delivery of educational kits to 300 students across 6 schools in Shahapur Taluka on 21 June 2026. Longitudinal academic outcome metrics are not recorded in the source report.',
+        challenges: [
+          'Coordinating multi-village field routes across six dispersed communities in Shahapur Taluka on 21 June 2026.',
+          'Maintaining distinct archival records separating Shahapur kit assembly (20 June), Shahapur distribution (21 June), and Prayagraj outreach.',
+        ],
+        acknowledgements: [
+          'School staff and headmasters across Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad.',
+          'Garad Foundation field volunteers and Mission Bharari supporters.',
+        ],
+      };
+
+    case 'eco-friendly-ganpati-making-schools-2026':
+      return {
+        targetGroup: 'School students participating in weekly in-school Shadu clay idol workshops.',
+        actualReach: 'Approximately 250 students across around 3 schools and 2 classes crafted approximately 250 Shadu clay idols in September 2026.',
+        keyAchievement:
+          'Delivered consistent weekly hands-on eco-cultural learning throughout September 2026 across multiple schools.',
+        tableHeaders: ['Programme Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Student Reach', 'Approx. 250 students', 'Approximate participation across weekly September 2026 sessions'],
+          ['Settings Covered', 'Around 3 schools & 2 classes', 'Specific school names and city not recorded in source'],
+          ['Environmental Output', 'Approx. 250 Shadu clay idols', 'Handcrafted biodegradable clay idols made by students'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm weekly sessions in September 2026 engaging approximately 250 students to craft around 250 natural Shadu clay idols. Exact school identities and post-festival household adoption were not separately tracked.',
+        challenges: [
+          'Transporting and preparing Shadu clay supplies reliably for weekly multi-classroom sessions.',
+          'Guiding around 250 young students step by step while preserving school timetable windows.',
+        ],
+        acknowledgements: [
+          'Cooperating schools, teachers, and students participating in September 2026.',
+          'Garad Foundation volunteers facilitating classroom Shadu clay sculpting.',
+        ],
+      };
+
+    case 'mission-bharari-phase-4-prayagraj':
+      return {
+        targetGroup: 'Underserved school students in Prayagraj, Uttar Pradesh.',
+        actualReach: '400 students equipped with comprehensive eight-component educational kits (date unspecified in source report).',
+        keyAchievement:
+          'Expanded Mission Bharari - Phase 4 inter-state to Prayagraj, Uttar Pradesh, equipping 400 students with school bags, stationery, drawing books, notebooks, and revision materials.',
+        tableHeaders: ['Outreach Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Students Reached', '400 students', 'Prayagraj, Uttar Pradesh'],
+          ['Kit Components (8)', 'Bags, pens, pencils, drawing notebooks, crayons, rulers, notebooks, revision materials', 'Combined everyday academic and creative learning supplies'],
+          ['Archive Boundary', 'Date not specified', 'Documented separately from Shahapur kit assembly & distribution'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm distribution of complete educational and revision kits to 400 students in Prayagraj, Uttar Pradesh. Exact distribution dates and school-by-school breakdowns were not recorded in the source summary.',
+        challenges: [
+          'Managing inter-state kit logistics and completeness for 400 students in Prayagraj.',
+          'Integrating both creative art materials and structured revision resources within each student kit.',
+        ],
+        acknowledgements: [
+          'Local partners, school coordinators, and volunteers in Prayagraj, Uttar Pradesh.',
+          'Mission Bharari supporters and Garad Foundation team members.',
+        ],
+      };
+
+    case 'kolam-art-workshop-2026':
+      return {
+        targetGroup: 'Community learners exploring traditional South Indian Kolam art.',
+        actualReach: 'Approximately 25 participants guided by facilitator Akash Kale on 1 November 2026 (venue not specified).',
+        keyAchievement:
+          'Preserved living regional heritage through a focused, hands-on South Indian Kolam art workshop.',
+        tableHeaders: ['Workshop Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Participants', 'Approx. 25 learners', 'Approximate cohort size as recorded in source report'],
+          ['Date & Facilitator', '1 November 2026 | Akash Kale', 'Traditional South Indian geometric Kolam art'],
+          ['Venue', 'Location not specified', 'Not recorded in the source report'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm completion of the 1 November 2026 Kolam Art Workshop facilitated by Akash Kale for approximately 25 participants.',
+        challenges: [
+          'Introducing traditional dot-grid symmetry to beginners in an approachable single-session workshop.',
+          'Documenting cultural sessions accurately when venue details are absent from legacy summary notes.',
+        ],
+        acknowledgements: [
+          'Akash Kale for facilitating the traditional Kolam Art Workshop.',
+          'Participating learners and Garad Foundation cultural volunteers.',
+        ],
+      };
+
+    case 'youth-leadership-training-program-2026':
+      return {
+        targetGroup: 'Young adults aged 18-30 years seeking leadership, communication, and decision-making skills.',
+        actualReach: 'Approximately 25 young adults (18-30 years) trained free of cost on 15 November 2026 at Wamanrao Oka Blood Centre Hall, Thane West.',
+        keyAchievement:
+          'Delivered accessible, fee-free youth leadership mentorship covering leadership, communication, confidence-building, and decision-making.',
+        tableHeaders: ['Programme Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Cohort & Age Group', 'Approx. 25 youth (18-30 years)', 'Offered completely free of cost to participants'],
+          ['Date & Venue', '15 November 2026 | Wamanrao Oka Blood Centre Hall', 'Thane West, Maharashtra'],
+          ['Core Focus Areas', '4 leadership capacities', 'Leadership, communication, confidence-building, decision-making'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm free participation by approximately 25 young adults aged 18-30 on 15 November 2026 in Thane West.',
+        challenges: [
+          'Tailoring leadership exercises to resonate across diverse students and early-career youth aged 18-30.',
+          'Maintaining high engagement without participation fees through volunteer-driven coordination.',
+        ],
+        acknowledgements: [
+          'Wamanrao Oka Blood Centre Hall, Thane West for providing the venue.',
+          'Programme mentors, youth participants, and Garad Foundation volunteers.',
+        ],
+      };
+
+    case 'communication-skills-training-field-facilitators-pali':
+      return {
+        targetGroup: 'Frontline field facilitators working under Seva Sahayog Foundation\'s Kishori Vikas Prakalp.',
+        actualReach: 'More than 60 field facilitators trained in Pali, Maharashtra (exact date not specified in source report).',
+        keyAchievement:
+          'Delivered a Train-the-Trainer communication capacity workshop equipping >60 facilitators who mentor adolescent girls.',
+        tableHeaders: ['Training Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Facilitators Trained', 'More than 60 field facilitators', 'Pali, Maharashtra (exact date unspecified)'],
+          ['Programme Partnership', 'Kishori Vikas Prakalp, Seva Sahayog Foundation', 'Train-the-Trainer capacity-building model'],
+          ['Skills Addressed', '4 communication pillars', 'Effective communication, confidence, active listening, adolescent rapport'],
+        ],
+        outcomesNote:
+          'Documented outputs verify training delivery to more than 60 field facilitators in Pali, Maharashtra under Kishori Vikas Prakalp. Down-stream adolescent reach and exact session date are not specified in the source report.',
+        challenges: [
+          'Facilitating practical active-listening and communication role-plays for a large cohort of over 60 field practitioners.',
+          'Equipping trainers with relatable communication tools adaptable across varied rural adolescent settings.',
+        ],
+        acknowledgements: [
+          'Seva Sahayog Foundation and Kishori Vikas Prakalp field leadership.',
+          'Over 60 participating field facilitators in Pali, Maharashtra, and Garad Foundation trainers.',
+        ],
+      };
+
+    case 'time-management-self-discipline-session':
+      return {
+        targetGroup: 'Adolescent girls building study habits, daily structure, and personal discipline.',
+        actualReach: 'Approximately 80 adolescent girls participated in the interactive life-skills session (date and location unspecified).',
+        keyAchievement:
+          'Engaged approximately 80 adolescent girls in practical methods for prioritisation, consistency, time management, and self-discipline.',
+        tableHeaders: ['Session Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Participants', 'Approx. 80 adolescent girls', 'Approximate participant cohort recorded in source'],
+          ['Core Habits', 'Time, priorities, consistency, discipline', 'Practical daily routines for school and personal growth'],
+          ['Date & Venue', 'Not specified', 'Exact date and location not recorded in source report'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm interactive participation by approximately 80 adolescent girls across core time-management and self-discipline exercises.',
+        challenges: [
+          'Addressing practical time pressures faced by adolescent girls balancing studies and household duties.',
+          'Making self-discipline concrete through simple daily priority-setting frameworks.',
+        ],
+        acknowledgements: [
+          'Participating adolescent girls and session coordinators.',
+          'Garad Foundation life-skills facilitators and volunteers.',
+        ],
+      };
+
+    case 'shivshala-panvel':
+      return {
+        targetGroup: 'School students in Panvel, Maharashtra exploring experiential leadership.',
+        actualReach: 'Approximately 160 students participated in Panvel in collaboration with Seva Sahayog (date unspecified).',
+        keyAchievement:
+          'Used the experiential "Save the Team" challenge to bring Chhatrapati Shivaji Maharaj\'s leadership wisdom alive for ~160 students.',
+        tableHeaders: ['Session Parameter', 'Documented Detail', 'Notes'],
+        tableRows: [
+          ['Participants & Location', 'Approx. 160 students | Panvel, Maharashtra', 'Exact session date not recorded in source report'],
+          ['Collaborator', 'Seva Sahayog', 'Joint experiential youth leadership session'],
+          ['Signature Exercise', '"Save the Team" activity', 'Self-leadership, ownership, strategic thinking, teamwork, decision-making'],
+        ],
+        outcomesNote:
+          'Documented outputs confirm delivery of Shivshala and the "Save the Team" activity to approximately 160 students in Panvel with Seva Sahayog.',
+        challenges: [
+          'Coordinating participatory group challenges smoothly across approximately 160 students.',
+          'Connecting experiential gameplay insights clearly to ethical decision-making and team ownership.',
+        ],
+        acknowledgements: [
+          'Seva Sahayog for collaborating on Shivshala in Panvel, Maharashtra.',
+          'Host school educators, participating students, and Garad Foundation facilitators.',
+        ],
+      };
+
+    case 'project-urja-portable-solar-light-initiative':
+      return {
+        targetGroup: 'Students and households across tribal and rural communities with limited reliable electricity.',
+        actualReach: '1,040 students reached across 20 schools (dates, locations, partner details, and total device counts not specified in source report).',
+        keyAchievement:
+          'Combined youth-led adaptation of compact, portable solar lighting systems with energy-awareness and care training across 20 schools serving 1,040 students.',
+        tableHeaders: ['Project Parameter', 'Documented Detail', 'Verification / Archive Notes'],
+        tableRows: [
+          ['Verified Reach', '1,040 students | 20 schools', 'Directly documented reach figures in source report'],
+          ['Technology Approach', 'Customised portable solar lights', 'Compact, lightweight, durable modification of existing solar systems'],
+          ['Education & Youth Role', 'Energy awareness & youth innovation', 'Sessions on solar benefits, charging, and maintenance; youth-led implementation'],
+          ['Dates, Locations & Unit Count', 'Not specified in source record', 'No dates, district names, partner names, or unit totals are fabricated'],
+        ],
+        outcomesNote:
+          'Documented records confirm outreach reaching 1,040 students across 20 schools alongside practical solar-lighting adaptation and community energy-awareness sessions. Exact implementation dates, geographic locations, partner credits, and device unit totals are not recorded in the source report and remain unspecified.',
+        challenges: [
+          'Modifying existing solar lighting solutions to be compact, durable, and dependable under rural operating conditions.',
+          'Pairing physical lighting access with practical community education on proper charging and system maintenance.',
+        ],
+        acknowledgements: [
+          'Young volunteers who designed, modified, and implemented practical portable solar solutions.',
+          'Educators, students, and community members across the 20 participating schools.',
+        ],
+      };
+
+    default:
+      return {
+        targetGroup: `Participants and community beneficiaries served through ${activity.title}.`,
+        actualReach:
+          activity.verifiedMetrics.length > 0
+            ? activity.verifiedMetrics.map((m) => `${m.label}: ${m.value}`).join('; ')
+            : 'Documented in source activity record.',
+        keyAchievement: activity.cardDescription,
+        tableHeaders: ['Documented Metric', 'Verified Figure', 'Archive Detail'],
+        tableRows:
+          activity.verifiedMetrics.length > 0
+            ? activity.verifiedMetrics.map((m) => [
+                m.label,
+                m.value,
+                m.sublabel || activity.cardDate,
+              ])
+            : [['Activity Status', activity.cardDate, activity.location]],
+        outcomesNote:
+          activity.outputs?.summaryNote ||
+          `Documented outputs are compiled strictly from the verified archive record for ${activity.title}.`,
+        challenges: [
+          `Coordinating responsive ground delivery for ${activity.shortTitle} within documented community needs.`,
+        ],
+        acknowledgements: [
+          ...(activity.partners?.map((p) => `${p.name} (${p.role})`) || []),
+          'Garad Foundation volunteers, community participants, and supporting well-wishers.',
         ],
       };
   }
@@ -1701,9 +2307,12 @@ async function generateActivityReportPdf(activity: ActivityRecord) {
 
   // 12. CLOSING NOTE
   drawSectionHeading(doc, '11', 'Closing Note & Institutional Contact');
+  const closingPeriodLabel = activity.yearDisplay.includes('–')
+    ? `FY ${activity.yearDisplay}`
+    : 'documented archival';
   drawParagraph(
     doc,
-    `This activity report has been compiled from Garad Foundation's documented FY ${activity.yearDisplay} activity records for transparent sharing with corporate CSR teams, institutional partners, donors, and community stakeholders.`
+    `This activity report has been compiled from Garad Foundation's ${closingPeriodLabel} activity records for transparent sharing with corporate CSR teams, institutional partners, donors, and community stakeholders.`
   );
   drawDataTable(
     doc,
@@ -1720,7 +2329,7 @@ async function generateActivityReportPdf(activity: ActivityRecord) {
   applyRunningHeadersAndFooters(
     doc,
     activity.shortTitle,
-    `Garad Foundation  |  ${activity.shortTitle} Activity Report  |  FY ${activity.yearDisplay}`
+    `Garad Foundation  |  ${activity.shortTitle} Activity Report  |  ${editionLabel}`
   );
 
   const stats = await writePdfToFile(doc, targetPath);

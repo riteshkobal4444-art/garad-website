@@ -2068,20 +2068,20 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
   },
 
   // ---------------------------------------------------------------------------
-  // 12. Mission Bharari – Phase 4: Shahapur Distribution (Date Unspecified)
+  // 12. Mission Bharari – Phase 4: Shahapur Distribution (21 June 2026)
   //     NOTE: Strictly separate from #11 (kit assembly) and #14 (Prayagraj).
   // ---------------------------------------------------------------------------
   {
     id: 'activity-27',
     slug: 'mission-bharari-phase-4-shahapur-distribution',
-    archiveNumber: 'GF-UN-27',
+    archiveNumber: 'GF-26-27',
     title: 'Mission Bharari – Phase 4: Empowering Dreams Through Education',
     subtitle: 'Educational Kit Distribution Across Six Schools in Shahapur Taluka',
     shortTitle: 'Mission Bharari Phase 4 · Shahapur',
-    year: 'unspecified',
-    yearDisplay: 'Date Unspecified',
-    date: 'Date Not Specified',
-    cardDate: 'Date Unspecified',
+    year: calculateFinancialYear('21 June 2026'),
+    yearDisplay: formatFinancialYearLabel(calculateFinancialYear('21 June 2026')),
+    date: '21 June 2026',
+    cardDate: '21 June 2026',
     location: 'Shahapur Taluka, Maharashtra (6 Schools)',
     cardLocation: 'Shahapur Taluka, Maharashtra',
     category: 'Education',
@@ -2090,26 +2090,27 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
     cardKeyStat: '300 Students · 6 Schools',
     cardStatIcon: 'graduation',
     introduction:
-      'Under Mission Bharari – Phase 4, Garad Foundation carried out school-level educational kit distributions across six schools in Shahapur Taluka, reaching 300 students in Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad. This entry documents the field distribution across Shahapur Taluka, separate from the kit assembly session and the Prayagraj outreach.',
-    seoTitle: 'Mission Bharari – Phase 4: Shahapur Distribution — Garad Foundation',
+      'On 21 June 2026, under Mission Bharari – Phase 4, Garad Foundation carried out school-level educational kit distributions across six schools in Shahapur Taluka, reaching 300 students in Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad. This entry documents the 21 June 2026 field distribution across Shahapur Taluka, separate from the 20 June 2026 kit assembly session and the Prayagraj outreach.',
+    seoTitle: 'Mission Bharari – Phase 4: Shahapur Distribution (2026) — Garad Foundation',
     seoDescription:
-      'Archival report on Mission Bharari – Phase 4 educational kit distribution reaching 300 students across 6 schools in Shahapur Taluka.',
+      'Archival report on Mission Bharari – Phase 4 educational kit distribution reaching 300 students across 6 schools in Shahapur Taluka on 21 June 2026.',
     heroImage: {
       imagePath: null,
       alt: 'Archival placeholder for Mission Bharari Phase 4 school distribution in Shahapur Taluka',
       caption:
-        'Mission Bharari – Phase 4: Empowering Dreams Through Education — 300 students across 6 schools in Shahapur Taluka received educational kits.',
-      dateRecorded: 'Date not specified in source report',
+        'Mission Bharari – Phase 4: Empowering Dreams Through Education (21 June 2026) — 300 students across 6 schools in Shahapur Taluka received educational kits.',
+      dateRecorded: '21 June 2026',
       locationRecorded: 'Shahapur Taluka, Maharashtra',
       visualMotif: 'education',
       placeholderLabel: 'Archival Photograph Pending · Shahapur Schools',
       safeguardingNote:
-        'Official event photographs and exact distribution date are not specified in the source record.',
+        'Official event photographs for the 21 June 2026 Shahapur Taluka distribution are awaiting archival upload.',
     },
     cardImage: {
       imagePath: null,
       alt: 'Archival card placeholder for Mission Bharari Phase 4 Shahapur distribution',
       caption: 'Educational kit distribution for 300 students across 6 schools in Shahapur Taluka.',
+      dateRecorded: '21 June 2026',
       locationRecorded: 'Shahapur Taluka, Maharashtra',
       visualMotif: 'education',
       placeholderLabel: 'Shahapur · 300 Students · 6 Schools',
@@ -2118,8 +2119,8 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
       {
         id: 'meta-date',
         eyebrow: 'Date',
-        title: 'Date Not Specified',
-        subtitle: 'Not recorded in source report',
+        title: '21 June 2026',
+        subtitle: 'FY 2026–2027',
         icon: 'calendar',
       },
       {
@@ -2215,14 +2216,14 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
       eyebrow: 'Villages Covered',
       heading: 'Six Communities Reached in Shahapur Taluka',
       paragraphs: [
-        'Educational kits reached 300 students across six schools in the following villages of Shahapur Taluka: Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad.',
-        'Archival note: The exact distribution date was not specified in the source report and has therefore been preserved as unspecified rather than estimated.',
+        'On 21 June 2026, educational kits reached 300 students across six schools in the following villages of Shahapur Taluka: Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad.',
+        'This field distribution record is documented separately from the 20 June 2026 Shahapur kit assembly session and the Prayagraj Phase 4 outreach.',
       ],
     },
     outputs: {
       sidebarTitle: 'Documented Outputs',
       items: [
-        '300 students received educational kits across 6 schools in Shahapur Taluka',
+        '300 students received educational kits across 6 schools in Shahapur Taluka on 21 June 2026',
         'Villages covered: Junvani, Sakadbav, Chilhar Wadi, Pachar Wadi, Veta, and Jambhulwad',
         'Documented separately from the Shahapur kit assembly session and the Prayagraj Phase 4 distribution',
       ],
@@ -2239,12 +2240,13 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
         imagePath: null,
         alt: 'Archival slot for Mission Bharari Phase 4 distribution in Shahapur Taluka',
         caption:
-          'Mission Bharari – Phase 4 (Shahapur Taluka) — Educational kits delivered to 300 students across 6 schools.',
+          'Mission Bharari – Phase 4 (Shahapur Taluka, 21 June 2026) — Educational kits delivered to 300 students across 6 schools.',
+        dateRecorded: '21 June 2026',
         locationRecorded: 'Shahapur Taluka, Maharashtra',
         visualMotif: 'education',
         placeholderLabel: 'Archival Slot · Shahapur Distribution',
         safeguardingNote:
-          'Placeholder awaiting official event photographs; exact distribution date is unspecified in the source record.',
+          'Placeholder awaiting official event photographs from 21 June 2026.',
       },
     ],
     relatedActivitySlugs: [
@@ -3510,6 +3512,195 @@ export const NEW_ACTIVITIES_2025_2026: ActivityRecord[] = [
       'shivshala-bahadoli',
       'youth-leadership-training-program-2026',
       'communication-skills-training-field-facilitators-pali',
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // 20. Project Urja – Portable Solar Light Initiative (Date & Location Unspecified)
+  // ---------------------------------------------------------------------------
+  {
+    id: 'activity-35',
+    slug: 'project-urja-portable-solar-light-initiative',
+    archiveNumber: 'GF-UN-35',
+    title: 'Project Urja – Bringing Safe, Sustainable Solar Lighting to Tribal Communities',
+    subtitle: 'Project Urja – Portable Solar Light Initiative',
+    shortTitle: 'Project Urja – Portable Solar Light',
+    year: 'unspecified',
+    yearDisplay: 'Date Unspecified',
+    date: 'Date Not Specified',
+    cardDate: 'Date Unspecified',
+    location: 'Location Not Specified',
+    cardLocation: '',
+    category: 'Community Welfare',
+    secondaryCategories: ['Education', 'Environment'],
+    categoryDisplayLabel: 'Project / Community Development / Renewable Energy',
+    cardDescription:
+      'Youth-led renewable energy and community development project introducing compact, portable solar lighting systems and energy awareness across tribal areas, reaching 1,040 students across 20 schools.',
+    cardKeyStat: '1,040 Students · 20 Schools',
+    cardStatIcon: 'leaf',
+    introduction:
+      'In many tribal and rural communities, reliable electricity and safe evening lighting remain everyday challenges that affect both household wellbeing and children’s ability to study after sunset. Through Project Urja – Portable Solar Light Initiative, Garad Foundation introduced practical, portable solar lighting solutions and solar energy awareness in tribal communities, reaching 1,040 students across 20 schools.',
+    seoTitle: 'Project Urja – Portable Solar Light Initiative — Garad Foundation',
+    seoDescription:
+      'Archival project report on Garad Foundation’s Project Urja – Portable Solar Light Initiative, bringing safe, sustainable solar lighting and energy awareness to 1,040 students across 20 schools.',
+    heroImage: {
+      imagePath: null,
+      alt: 'Archival placeholder for Project Urja – Portable Solar Light Initiative',
+      caption:
+        'Project Urja – Bringing Safe, Sustainable Solar Lighting to Tribal Communities (1,040 students reached across 20 schools).',
+      dateRecorded: 'Date not specified in source report',
+      locationRecorded: 'Location not specified in source report',
+      visualMotif: 'environment',
+      placeholderLabel: 'Archival Photograph Pending · Project Urja',
+      safeguardingNote:
+        'Official event photographs, dates, and location specifics are not recorded in the source project report.',
+    },
+    cardImage: {
+      imagePath: null,
+      alt: 'Archival card placeholder for Project Urja portable solar light initiative',
+      caption: 'Portable solar lighting and clean energy awareness reaching 1,040 students across 20 schools.',
+      visualMotif: 'environment',
+      placeholderLabel: 'Project Urja · 1,040 Students · 20 Schools',
+    },
+    metadataCards: [
+      {
+        id: 'meta-date',
+        eyebrow: 'Date',
+        title: 'Date Not Specified',
+        subtitle: 'Not recorded in source report',
+        icon: 'calendar',
+      },
+      {
+        id: 'meta-location',
+        eyebrow: 'Location',
+        title: 'Not Specified',
+        subtitle: 'Tribal and rural communities covered',
+        icon: 'map-pin',
+      },
+      {
+        id: 'meta-reach',
+        eyebrow: 'Verified Reach',
+        title: '1,040 Students',
+        subtitle: 'Across 20 schools',
+        icon: 'users',
+      },
+      {
+        id: 'meta-category',
+        eyebrow: 'Focus Area',
+        title: 'Community & Renewable Energy',
+        subtitle: 'Portable solar lighting initiative',
+        icon: 'award',
+      },
+    ],
+    verifiedMetrics: [
+      {
+        value: '1,040',
+        label: 'Students Reached',
+        sublabel: 'Engaged across tribal and rural school communities',
+        accent: 'forest',
+      },
+      {
+        value: '20',
+        label: 'Schools Covered',
+        sublabel: 'Participated in solar light and clean-energy outreach',
+        accent: 'terracotta',
+      },
+    ],
+    needAndRationale: {
+      id: 'need-and-rationale',
+      eyebrow: 'Bringing Light Through Innovation',
+      heading: 'Why Safe Evening Lighting Matters for Tribal and Rural Families',
+      paragraphs: [
+        'In many tribal and rural communities, lack of access to reliable electricity makes daily life difficult, especially after dark. Without dependable lighting, children struggle to study safely at night and families often depend on traditional methods that are both unsafe and unhealthy.',
+        'Garad Foundation initiated Project Urja to create a meaningful change—making safe, clean, and sustainable lighting accessible to communities in need.',
+      ],
+    },
+    whatWeDid: {
+      id: 'what-we-did',
+      eyebrow: 'Programme Delivery',
+      heading: 'A Practical Solution for Local Needs',
+      paragraphs: [
+        'Working closely with young volunteers, the Foundation designed a simple, practical portable solar lighting system tailored to real ground realities. Rather than introducing complicated devices that could easily break down or remain unused, volunteers focused on modifying existing solar solutions into compact, lightweight, and durable units suited for local conditions.',
+        'Each unit is easy to carry, easy to use, and dependable in areas with limited power supply. Alongside making these solar systems available, Project Urja conducted energy awareness sessions in communities and across 20 schools—reaching 1,040 students—so learners and families understood the benefits of solar energy and how to charge and care for their devices properly.',
+      ],
+    },
+    objectivesSectionEyebrow: 'Key Highlights',
+    objectivesSectionHeading: 'Practical Innovation, Clean Energy and Youth Ownership',
+    objectives: [
+      {
+        id: 'obj-1',
+        title: 'Customised Solar Devices',
+        description:
+          'Existing solar solutions were modified to make them compact, durable, and well suited for local tribal community use.',
+        icon: 'sparkles',
+      },
+      {
+        id: 'obj-2',
+        title: 'Portable and Easy to Use',
+        description:
+          'Lightweight lights were designed for easy carrying and everyday usability in areas with limited power supply.',
+        icon: 'check',
+      },
+      {
+        id: 'obj-3',
+        title: 'Energy Awareness',
+        description:
+          'Community and school sessions helped recipients understand solar energy benefits alongside proper charging and maintenance.',
+        icon: 'book',
+      },
+      {
+        id: 'obj-4',
+        title: 'Youth-Led Innovation',
+        description:
+          'Young volunteers were actively involved in adapting, developing, and implementing practical solutions on the ground.',
+        icon: 'users',
+      },
+    ],
+    implementation: {
+      deliveryModel:
+        'Youth-led adaptation of portable solar lighting systems paired with clean-energy and maintenance awareness across 20 schools',
+    },
+    participationDetails: {
+      eyebrow: 'Creating a Meaningful Impact',
+      heading: 'Education Support, Healthier Homes and Community Empowerment',
+      paragraphs: [
+        'For many students across the 20 participating schools, a reliable solar light provides brighter, safer evening study conditions, supporting continuity in learning without straining eyes in dim or smoky rooms.',
+        'Reducing dependence on harmful traditional lighting fuels also contributes to healthier living conditions inside rural homes, while showing how community-driven problem solving can nurture confidence, clean-energy habits, and lasting self-reliance. Archival note: exact implementation dates, specific village or district names, partner details, and total unit counts were not recorded in the source report and remain unspecified.',
+      ],
+    },
+    outputs: {
+      sidebarTitle: 'Documented Outputs',
+      items: [
+        '1,040 students reached across 20 schools',
+        'Customised existing solar solutions into compact, lightweight, durable portable lights for tribal communities',
+        'Conducted awareness sessions on solar energy benefits, proper charging, and care',
+        'Engaged youth volunteers directly in modifying and implementing local clean-energy solutions',
+        'Archival note: exact dates, locations, partner names, and total device counts are not specified in the source record',
+      ],
+    },
+    reflection: {
+      eyebrow: 'Field Reflection',
+      heading: 'Innovation That Makes a Difference',
+      paragraphs: [
+        'Project Urja stands as an example of how simple, thoughtful ideas can solve real problems on the ground. It proves that innovation does not need to be complicated—just practical, purposeful, and driven by a genuine commitment to making a difference.',
+      ],
+    },
+    gallery: [
+      {
+        imagePath: null,
+        alt: 'Archival slot for Project Urja portable solar light initiative',
+        caption:
+          'Project Urja – Portable Solar Light Initiative — Bringing safe, sustainable solar lighting and energy awareness to 1,040 students across 20 schools.',
+        visualMotif: 'environment',
+        placeholderLabel: 'Archival Slot · Project Urja',
+        safeguardingNote:
+          'Placeholder awaiting official event photographs; dates and locations are unspecified in the source record.',
+      },
+    ],
+    relatedActivitySlugs: [
+      'mission-bharari-phase-4-shahapur-distribution',
+      'raincoat-distribution-kev-vikramgad',
+      'eco-friendly-ganpati-making-schools-2026',
     ],
   },
 ];

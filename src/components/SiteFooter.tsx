@@ -18,6 +18,7 @@ interface SiteFooterProps {
   onNavigateCsr: () => void;
   onNavigateReports: () => void;
   onNavigateDonate: () => void;
+  onNavigateAdmin?: () => void;
 }
 
 export function SiteFooter({
@@ -31,6 +32,7 @@ export function SiteFooter({
   onNavigateCsr,
   onNavigateReports,
   onNavigateDonate,
+  onNavigateAdmin,
 }: SiteFooterProps) {
   const handleLink = (
     e: React.MouseEvent<HTMLAnchorElement>,
@@ -210,7 +212,21 @@ export function SiteFooter({
             © {new Date().getFullYear()} {GARAD_CONTACT_INFO.organisationName}.
             All rights reserved.
           </p>
-          <p>{GARAD_CONTACT_INFO.cityRegion}</p>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span>{GARAD_CONTACT_INFO.cityRegion}</span>
+            {onNavigateAdmin && (
+              <>
+                <span aria-hidden="true">·</span>
+                <a
+                  href="/admin"
+                  onClick={(e) => handleLink(e, onNavigateAdmin)}
+                  className="font-semibold text-[#0D3021] hover:text-[#9A3B1E] transition-colors"
+                >
+                  Admin Studio
+                </a>
+              </>
+            )}
+          </div>
         </div>
       </div>
     </footer>

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { ArrowLeft } from 'lucide-react';
 import {
@@ -17,6 +17,7 @@ import {
   AppRoute,
   getAboutPath,
   getActivityPath,
+  getAdminPath,
   getArchivePath,
   getCsrPartnershipsPath,
   getCsrProjectPath,
@@ -63,6 +64,8 @@ import {
   EASE_EDITORIAL,
   ScrollProgressBar,
 } from './components/motion/MotionPrimitives';
+
+const AdminStudioApp = lazy(() => import('./admin/AdminStudioApp'));
 
 function getNavKeyForRoute(r: AppRoute): NavSectionKey | null {
   switch (r.view) {
@@ -286,6 +289,35 @@ export default function App() {
     route.view === 'donate' || route.view === 'donation-success';
   const isCsrFlow = route.view === 'csr' || route.view === 'csr-project';
 
+  const navigateToAdminSubPath = (subPath: string) => {
+    const cleanSubPath = subPath.replace(/^\/+|\/+$/g, '');
+    pushRoute(getAdminPath(cleanSubPath));
+    setRoute({ view: 'admin', subPath: cleanSubPath });
+    setActiveNav(null);
+  };
+
+  if (route.view === 'admin') {
+    return (
+      <MotionConfig reducedMotion="user">
+        <Suspense
+          fallback={
+            <div className="min-h-screen bg-[#F6F7F5] flex items-center justify-center px-6">
+              <p className="text-[13.5px] font-medium text-[#5B6660]">
+                Loading Garad Foundation Admin Studio…
+              </p>
+            </div>
+          }
+        >
+          <AdminStudioApp
+            subPath={route.subPath}
+            onNavigateAdminPath={navigateToAdminSubPath}
+            onReturnToPublicSite={navigateToHome}
+          />
+        </Suspense>
+      </MotionConfig>
+    );
+  }
+
   return (
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen bg-editorial-canvas text-[#171C19] flex flex-col">
@@ -307,6 +339,7 @@ export default function App() {
           onNavigateDonate={navigateToDonate}
           onNavigateCsr={() => navigateToCsr()}
           onNavigateReports={navigateToReports}
+          onNavigateAdmin={() => navigateToAdminSubPath('')}
         />
 
         <ScrollProgressBar />
@@ -589,6 +622,7 @@ export default function App() {
           onNavigateCsr={() => navigateToCsr()}
           onNavigateReports={navigateToReports}
           onNavigateDonate={navigateToDonate}
+          onNavigateAdmin={() => navigateToAdminSubPath('')}
         />
 
         {/* Modals & Lightbox */}

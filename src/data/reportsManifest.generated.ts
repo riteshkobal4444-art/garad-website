@@ -21,106 +21,246 @@ export const GENERATED_ACTIVITY_REPORTS: Record<string, GeneratedReportFileMeta>
   "utsavachi-shidori": {
     "fileUrl": "/assets/reports/activities/utsavachi-shidori-report.pdf",
     "downloadFilename": "Garad-Foundation-Utsavachi-Shidori-Activity-Report.pdf",
-    "fileSizeBytes": 15566,
+    "fileSizeBytes": 15584,
     "fileSizeLabel": "15 KB",
     "pageCount": 5
   },
   "menstrual-hygiene-awareness": {
     "fileUrl": "/assets/reports/activities/menstrual-hygiene-awareness-report.pdf",
     "downloadFilename": "Garad-Foundation-Menstrual-Hygiene-Awareness-Activity-Report.pdf",
-    "fileSizeBytes": 15939,
+    "fileSizeBytes": 15957,
     "fileSizeLabel": "16 KB",
     "pageCount": 5
   },
   "online-essay-poetry-competition": {
     "fileUrl": "/assets/reports/activities/online-essay-poetry-report.pdf",
     "downloadFilename": "Garad-Foundation-Online-Essay-Poetry-Competition-Activity-Report.pdf",
-    "fileSizeBytes": 14604,
+    "fileSizeBytes": 14620,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "online-videography-awareness-contest": {
     "fileUrl": "/assets/reports/activities/online-videography-report.pdf",
     "downloadFilename": "Garad-Foundation-Online-Videography-Contest-Activity-Report.pdf",
-    "fileSizeBytes": 15222,
+    "fileSizeBytes": 15240,
     "fileSizeLabel": "15 KB",
     "pageCount": 5
   },
   "mission-bharari-phase-1": {
     "fileUrl": "/assets/reports/activities/mission-bharari-phase-1-report.pdf",
     "downloadFilename": "Garad-Foundation-Mission-Bharari-Phase-1-Activity-Report.pdf",
-    "fileSizeBytes": 17491,
+    "fileSizeBytes": 17501,
     "fileSizeLabel": "17 KB",
     "pageCount": 6
   },
   "marathi-rajbhasha-divas-spardha": {
     "fileUrl": "/assets/reports/activities/marathi-rajbhasha-divas-report.pdf",
     "downloadFilename": "Garad-Foundation-Marathi-Rajbhasha-Divas-Spardha-Activity-Report.pdf",
-    "fileSizeBytes": 14830,
+    "fileSizeBytes": 14835,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "abhivyakta-2024": {
     "fileUrl": "/assets/reports/activities/abhivyakta-2024-report.pdf",
     "downloadFilename": "Garad-Foundation-Abhivyakta-2024-Activity-Report.pdf",
-    "fileSizeBytes": 15510,
+    "fileSizeBytes": 15712,
     "fileSizeLabel": "15 KB",
     "pageCount": 5
   },
   "gudhi-shikshanachi": {
     "fileUrl": "/assets/reports/activities/gudhi-shikshanachi-report.pdf",
     "downloadFilename": "Garad-Foundation-Gudhi-Shikshanachi-Activity-Report.pdf",
-    "fileSizeBytes": 14098,
+    "fileSizeBytes": 14278,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "sanitary-pad-distribution": {
     "fileUrl": "/assets/reports/activities/sanitary-pad-distribution-2019-report.pdf",
     "downloadFilename": "Garad-Foundation-Sanitary-Pad-Distribution-2019-Activity-Report.pdf",
-    "fileSizeBytes": 14648,
-    "fileSizeLabel": "14 KB",
+    "fileSizeBytes": 14863,
+    "fileSizeLabel": "15 KB",
     "pageCount": 5
   },
   "chhatrapati-shivaji-maharaj-jayanti-2019": {
     "fileUrl": "/assets/reports/activities/chhatrapati-shivaji-maharaj-jayanti-2019-report.pdf",
     "downloadFilename": "Garad-Foundation-Chhatrapati-Shivaji-Maharaj-Jayanti-2019-Activity-Report.pdf",
-    "fileSizeBytes": 14198,
+    "fileSizeBytes": 14390,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "selfie-with-bappa": {
     "fileUrl": "/assets/reports/activities/selfie-with-bappa-report.pdf",
     "downloadFilename": "Garad-Foundation-Selfie-With-Bappa-Activity-Report.pdf",
-    "fileSizeBytes": 14250,
+    "fileSizeBytes": 14448,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "gyansetu": {
     "fileUrl": "/assets/reports/activities/gyansetu-report.pdf",
     "downloadFilename": "Garad-Foundation-Gyansetu-Activity-Report.pdf",
-    "fileSizeBytes": 14079,
+    "fileSizeBytes": 14258,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "blood-donation-drive-2022": {
     "fileUrl": "/assets/reports/activities/blood-donation-drive-2022-report.pdf",
     "downloadFilename": "Garad-Foundation-Blood-Donation-Drive-2022-Activity-Report.pdf",
-    "fileSizeBytes": 14507,
+    "fileSizeBytes": 14731,
     "fileSizeLabel": "14 KB",
     "pageCount": 5
   },
   "sandals-for-children": {
     "fileUrl": "/assets/reports/activities/sandals-for-children-report.pdf",
     "downloadFilename": "Garad-Foundation-Sandals-for-Children-Activity-Report.pdf",
-    "fileSizeBytes": 14725,
-    "fileSizeLabel": "14 KB",
+    "fileSizeBytes": 14907,
+    "fileSizeLabel": "15 KB",
     "pageCount": 5
   },
   "project-savitri": {
     "fileUrl": "/assets/reports/activities/project-savitri-report.pdf",
     "downloadFilename": "Garad-Foundation-Project-Savitri-Activity-Report.pdf",
-    "fileSizeBytes": 14817,
+    "fileSizeBytes": 15010,
+    "fileSizeLabel": "15 KB",
+    "pageCount": 5
+  },
+  "school-bag-distribution-gorhegaon-palghar": {
+    "fileUrl": "/assets/reports/activities/school-bag-distribution-gorhegaon-palghar-report.pdf",
+    "downloadFilename": "Garad-Foundation-School-Bag-Distribution-Gorhegaon-Activity-Report.pdf",
+    "fileSizeBytes": 14086,
     "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "raincoat-distribution-kev-vikramgad": {
+    "fileUrl": "/assets/reports/activities/raincoat-distribution-kev-vikramgad-report.pdf",
+    "downloadFilename": "Garad-Foundation-Raincoat-Distribution-Kev-Vikramgad-Activity-Report.pdf",
+    "fileSizeBytes": 14011,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "eco-friendly-ganpati-making-workshop-2025": {
+    "fileUrl": "/assets/reports/activities/eco-friendly-ganpati-making-workshop-2025-report.pdf",
+    "downloadFilename": "Garad-Foundation-Eco-Friendly-Ganpati-Workshop-2025-Activity-Report.pdf",
+    "fileSizeBytes": 14562,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "communication-skills-public-speaking-workshop": {
+    "fileUrl": "/assets/reports/activities/communication-skills-public-speaking-workshop-report.pdf",
+    "downloadFilename": "Garad-Foundation-Communication-Skills-Public-Speaking-Workshop-Activity-Report.pdf",
+    "fileSizeBytes": 13667,
+    "fileSizeLabel": "13 KB",
+    "pageCount": 5
+  },
+  "flood-relief-hygiene-kit-distribution-dharashiv": {
+    "fileUrl": "/assets/reports/activities/flood-relief-hygiene-kit-distribution-dharashiv-report.pdf",
+    "downloadFilename": "Garad-Foundation-Dharashiv-Flood-Relief-Hygiene-Kits-Activity-Report.pdf",
+    "fileSizeBytes": 15590,
+    "fileSizeLabel": "15 KB",
+    "pageCount": 5
+  },
+  "youth-leadership-development-workshop-2025": {
+    "fileUrl": "/assets/reports/activities/youth-leadership-development-workshop-2025-report.pdf",
+    "downloadFilename": "Garad-Foundation-Youth-Leadership-Workshop-2025-Activity-Report.pdf",
+    "fileSizeBytes": 14376,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "dhaanyavitaran-phase-3": {
+    "fileUrl": "/assets/reports/activities/dhaanyavitaran-phase-3-report.pdf",
+    "downloadFilename": "Garad-Foundation-Dhaanyavitaran-Phase-3-Activity-Report.pdf",
+    "fileSizeBytes": 14519,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "abhivyakta-2026": {
+    "fileUrl": "/assets/reports/activities/abhivyakta-2026-report.pdf",
+    "downloadFilename": "Garad-Foundation-Abhivyakta-2026-Activity-Report.pdf",
+    "fileSizeBytes": 14914,
+    "fileSizeLabel": "15 KB",
+    "pageCount": 5
+  },
+  "shivshala-bahadoli": {
+    "fileUrl": "/assets/reports/activities/shivshala-bahadoli-report.pdf",
+    "downloadFilename": "Garad-Foundation-Shivshala-Bahadoli-Activity-Report.pdf",
+    "fileSizeBytes": 14354,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "dhaanyavitaran-phase-4": {
+    "fileUrl": "/assets/reports/activities/dhaanyavitaran-phase-4-report.pdf",
+    "downloadFilename": "Garad-Foundation-Dhaanyavitaran-Phase-4-Activity-Report.pdf",
+    "fileSizeBytes": 14636,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "mission-bharari-phase-4-kit-assembly": {
+    "fileUrl": "/assets/reports/activities/mission-bharari-phase-4-kit-assembly-report.pdf",
+    "downloadFilename": "Garad-Foundation-Mission-Bharari-Phase-4-Kit-Assembly-Activity-Report.pdf",
+    "fileSizeBytes": 14791,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "mission-bharari-phase-4-shahapur-distribution": {
+    "fileUrl": "/assets/reports/activities/mission-bharari-phase-4-shahapur-distribution-report.pdf",
+    "downloadFilename": "Garad-Foundation-Mission-Bharari-Phase-4-Shahapur-Distribution-Activity-Report.pdf",
+    "fileSizeBytes": 14381,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "eco-friendly-ganpati-making-schools-2026": {
+    "fileUrl": "/assets/reports/activities/eco-friendly-ganpati-making-schools-2026-report.pdf",
+    "downloadFilename": "Garad-Foundation-Eco-Friendly-Ganpati-Schools-2026-Activity-Report.pdf",
+    "fileSizeBytes": 14428,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "mission-bharari-phase-4-prayagraj": {
+    "fileUrl": "/assets/reports/activities/mission-bharari-phase-4-prayagraj-report.pdf",
+    "downloadFilename": "Garad-Foundation-Mission-Bharari-Phase-4-Prayagraj-Activity-Report.pdf",
+    "fileSizeBytes": 14175,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "kolam-art-workshop-2026": {
+    "fileUrl": "/assets/reports/activities/kolam-art-workshop-2026-report.pdf",
+    "downloadFilename": "Garad-Foundation-Kolam-Art-Workshop-2026-Activity-Report.pdf",
+    "fileSizeBytes": 14026,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "youth-leadership-training-program-2026": {
+    "fileUrl": "/assets/reports/activities/youth-leadership-training-program-2026-report.pdf",
+    "downloadFilename": "Garad-Foundation-Youth-Leadership-Training-Program-2026-Activity-Report.pdf",
+    "fileSizeBytes": 14908,
+    "fileSizeLabel": "15 KB",
+    "pageCount": 5
+  },
+  "communication-skills-training-field-facilitators-pali": {
+    "fileUrl": "/assets/reports/activities/communication-skills-training-field-facilitators-pali-report.pdf",
+    "downloadFilename": "Garad-Foundation-Field-Facilitator-Communication-Training-Pali-Activity-Report.pdf",
+    "fileSizeBytes": 14955,
+    "fileSizeLabel": "15 KB",
+    "pageCount": 5
+  },
+  "time-management-self-discipline-session": {
+    "fileUrl": "/assets/reports/activities/time-management-self-discipline-session-report.pdf",
+    "downloadFilename": "Garad-Foundation-Time-Management-Self-Discipline-Activity-Report.pdf",
+    "fileSizeBytes": 14062,
+    "fileSizeLabel": "14 KB",
+    "pageCount": 5
+  },
+  "shivshala-panvel": {
+    "fileUrl": "/assets/reports/activities/shivshala-panvel-report.pdf",
+    "downloadFilename": "Garad-Foundation-Shivshala-Panvel-Activity-Report.pdf",
+    "fileSizeBytes": 14851,
+    "fileSizeLabel": "15 KB",
+    "pageCount": 5
+  },
+  "project-urja-portable-solar-light-initiative": {
+    "fileUrl": "/assets/reports/activities/project-urja-portable-solar-light-initiative-report.pdf",
+    "downloadFilename": "Garad-Foundation-Project-Urja-Portable-Solar-Light-Initiative-Report.pdf",
+    "fileSizeBytes": 15679,
+    "fileSizeLabel": "15 KB",
     "pageCount": 5
   }
 };
